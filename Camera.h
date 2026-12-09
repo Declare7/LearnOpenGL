@@ -58,6 +58,7 @@ private:
 
     float m_movementSpeed{2.5f};
     float m_scrolledSensitivity{0.05f};
+	
 };
 
 }//end namespace lngl
