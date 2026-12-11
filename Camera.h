@@ -2,7 +2,7 @@
 #define CAMERA_H
 
 #include <glm/glm.hpp>
-//main 8
+
 
 namespace lngl {
 
@@ -65,4 +65,3 @@ private:
 }//end namespace lngl
 
 #endif // CAMERA_H
-//test rebase2 3 8
